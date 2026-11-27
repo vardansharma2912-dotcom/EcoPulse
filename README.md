@@ -252,4 +252,4 @@ EcoPulse/
 
 ## 10. License
 
-Developed for educational and environmental studies academic purposes (CHE110). Open for student and campus sustainability research.
+Developed for educational and environmental studies academic purposes (CHE110). Open for students and campus sustainability research.
