@@ -48,7 +48,7 @@ Electricity generation accounts for a substantial proportion of global fossil fu
 - Ceiling and personal fans spinning in empty rooms (fans cool human skin, not air).
 - Laptops, monitors, and chargers continuously drawing vampire/standby power around the clock.
 
-Because individual students rarely see real-time utility bills or metering data, there is a lack of feedback connecting small daily habits to environmental impact. **EcoPulse** bridges this gap by providing an intuitive, transparent, and privacy-respecting reminder and tracking system that encourages mindful electricity conservation without requiring invasive IoT hardware.
+Because individually students rarely see real-time utility bills or metering data, there is a lack of feedback connecting small daily habits to environmental impact. **EcoPulse** bridges this gap by providing an intuitive, transparent, and privacy-respecting reminder and tracking system that encourages mindful electricity conservation without requiring invasive IoT hardware.
 
 ---
 
